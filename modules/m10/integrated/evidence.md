@@ -1,6 +1,6 @@
 # Source evidence — M10 integrated design
 
-Checked against approved SDA-v1 M10 outline and current canonical lesson source packs, 2026-11-16. All posts, workloads, page versions, cache sizes, deadlines and output thresholds are **original teaching assumptions**, not benchmarks.
+Originally reconciled 2026-11-16; synthesis correction evidence reconciled 2026-11-30 against the approved SDA-v1 M10 outline, accepted Stage A packs and independent Stage B technical report. All posts, workloads, page versions, cache sizes, deadlines and output thresholds are **original teaching assumptions**, not benchmarks.
 
 | Integrated claim | Direct supporting evidence and limits |
 | --- | --- |
@@ -10,4 +10,13 @@ Checked against approved SDA-v1 M10 outline and current canonical lesson source 
 | Confirmed revocation must order with read authorization/content release; physical bytes and already-issued capabilities are separate. | [M10-L01 evidence](../evidence/M10-L01.md), [M10-L02 evidence](../evidence/M10-L02.md), [M10-L06 evidence](../evidence/M10-L06.md). The stronger serialized gate is a proposed **design**, requiring implementation and independent technical proof. |
 | Other case-study invariants remain covered by individual lessons. | [M10-L04 evidence](../evidence/M10-L04.md), [M10-L05 evidence](../evidence/M10-L05.md), [M10-L07 evidence](../evidence/M10-L07.md), [M10-L08 evidence](../evidence/M10-L08.md). |
 
-Original diagrams and narrative, no borrowed images or prose. Primer is the approved topic map, not reused case-solution text. No production client, crawler, index, cache or revocation test executed. Independent technical/source and pedagogy/coverage checks and upstream MS05 reconciliation pending.
+Original diagrams and narrative, no borrowed images or prose. Primer is the approved topic map, not reused case-solution text. No production client, crawler, index, cache or revocation test executed. All eight Stage A cycles are ready. Accepted MS05 prerequisite inputs are from unmerged PR #100 head `4be95c524eb518df77b17edfd118643b39cb5107`; this is QA input availability, not a branch merge or publication approval. Stage B initial findings and bounded corrections are tracked separately in the automatic module reports/cycle; a correction draft does not certify its own review.
+
+## Synthesis correction evidence
+
+- [Google SRE Workbook: SLI specification and implementation](https://sre.google/workbook/implementing-slos/#moving-from-sli-specification-to-sli-implementation) supports explicit user populations, good-event criteria and measurement windows. The integration's workloads, eligibility oracle, deadlines, freshness bounds, targets and numerical cohorts are original synthetic teaching inputs, not observed service results or Google recommendations.
+- [AWS transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) supports separating atomic intent persistence from asynchronous delivery and handling duplicates; the two full architecture alternatives and event traces are original application designs.
+- [Elasticsearch 8.19 near-real-time search](https://www.elastic.co/guide/en/elasticsearch/reference/8.19/near-real-time.html) supports the distinction between stored/applied changes and query visibility; an all-reader source-cut manifest and its freshness threshold are custom contracts.
+- [OWASP per-request authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html#validate-the-permissions-on-every-request) supports coverage of every serving path. [S3 presigned URL expiration](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html#PresignedUrl-Expiration) documents request-time expiry and a previously started download continuing. Neither implements the custom stronger release/confirmation serialization: draining or actually fencing emitters before acknowledgement is a proposed application invariant, requiring implementation proof.
+
+These primary pages were independently inspected in the initial Stage B technical review, not newly claimed as browsed by the correcting author. Targeted re-review verifies the corrected synthesis and any new claims. No runtime or fault experiment was performed.

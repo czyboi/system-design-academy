@@ -343,6 +343,7 @@
         "path": "modules/m10/integrated/decision-summary.md",
         "sections": [
           "Compare components only after naming the invariant",
+          "Compare the full paths and the changed boundary",
           "Case decisions, evidence and cost"
         ]
       },
