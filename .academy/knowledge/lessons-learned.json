@@ -306,6 +306,13 @@
           "report": "modules/m10/reviews/automatic/lessons/M10-L08/pedagogy.md",
           "evidence": "curriculum/revision-1/CURRICULUM_MASTER.md",
           "lesson": "M10-L08"
+        },
+        {
+          "module": "m10",
+          "finding_id": "M10-INT-T1",
+          "review_role": "technical",
+          "report": "modules/m10/reviews/automatic/technical.md",
+          "evidence": "https://sre.google/workbook/implementing-slos/#moving-from-sli-specification-to-sli-implementation"
         }
       ]
     },
@@ -1046,6 +1053,29 @@
           "finding_id": "M02-P1",
           "review_role": "pedagogy",
           "report": "modules/m02/reviews/automatic/pedagogy.md",
+          "evidence": "curriculum/revision-1/CURRICULUM_MASTER.md"
+        }
+      ]
+    },
+    {
+      "key": "teach-changed-contract-before-assessing-it",
+      "tags": [
+        "synthesis",
+        "assessment",
+        "authorization"
+      ],
+      "problem": "An integrated exercise strengthened a timing invariant, but its causal protocol appeared only in the answer key rather than the mapped teaching.",
+      "prevention": "When synthesis changes a contract, teach a worked concurrent trace and its authority, action and confirmation boundaries before the assessment; verify the learner can reconstruct the new mechanism from teaching and prerequisites.",
+      "applies_to": [
+        "lesson_author",
+        "pedagogy_reviewer"
+      ],
+      "occurrences": [
+        {
+          "module": "m10",
+          "finding_id": "M10-SYN-PED-01",
+          "review_role": "pedagogy",
+          "report": "modules/m10/reviews/automatic/pedagogy.md",
           "evidence": "curriculum/revision-1/CURRICULUM_MASTER.md"
         }
       ]

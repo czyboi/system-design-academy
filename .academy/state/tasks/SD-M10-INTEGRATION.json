@@ -8,9 +8,9 @@
   "review_status": "not_reviewed",
   "current_phase": "author",
   "created_at": "2026-11-16T05:01:38.997Z",
-  "updated_at": "2026-11-30T03:18:03Z",
+  "updated_at": "2026-11-30T03:20:55.716869+00:00",
   "execution_control": "active",
-  "notes": "GitHub API manual state record only, taskctl/draft_handoff/review_cycle.py not run. Same-chat self-review, official QA pending. 166 coverage rows, 17 outcomes, upstream MS05 unmerged.",
+  "notes": "GitHub API manual state record only, taskctl/draft_handoff/review_cycle.py not run. Same-chat self-review, official QA pending. 166 coverage rows, 17 outcomes, upstream MS05 unmerged.\n2026-11-30 Codex continuation: actual scoped integration handoffs succeeded (ad82870, 8db20e6). All eight Stage A cycles ready; independent Stage B technical/provenance and pedagogy/coverage ready after module correction1. M10-INT-T1 and M10-SYN-PED-01 through04 resolved. Historical API-only/pending notes do not describe current QA. All content remains draft; no human approval, merge, publication or runtime experiment.",
   "steps": [
     {
       "step_id": "research",
@@ -102,14 +102,14 @@
   ],
   "review_statuses": {
     "technical": {
-      "status": "in_review",
-      "reason": "Module correction1 scoped handoff passed; independent targeted Stage B re-review assigned",
-      "updated_at": "2026-11-30T03:18:03Z"
+      "status": "reviewed",
+      "reason": "Independent targeted Stage B correction1: ready-for-human-review, M10-INT-T1 resolved, no open findings",
+      "updated_at": "2026-11-30T03:20:22Z"
     },
     "pedagogy": {
-      "status": "in_review",
-      "reason": "Module correction1 handed off; independent lesson-first synthesis/coverage re-review assigned",
-      "updated_at": "2026-11-30T03:18:03Z"
+      "status": "reviewed",
+      "reason": "Independent targeted Stage B correction1: ready-for-human-review; M10-SYN-PED-01 through04 resolved",
+      "updated_at": "2026-11-30T03:20:22Z"
     }
   }
 }
