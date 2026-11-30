@@ -38,7 +38,7 @@ Design B uses the same durable boundaries, with ordinary push/celebrity pull and
 | Cache node fails | The failed owner causes cold misses and unbounded shard load; an in-flight old g17 fill may populate the query-only key after g18 and return obsolete or private-scope results | Bound origin concurrency, coalesce hot misses, propagate client deadline and reject or label staleness per contract |
 | Slow shard | Responding shards may omit the highest-scoring unseen result yet answer “complete” | Strict export explicitly fails; browsing can return a labeled partial result if allowed |
 
-Design A can fit a uniformly small-follower, public, bounded-staleness product *after* correcting unsafe contracts. As proposed, it does not satisfy this strict export or private visibility requirement. B improves answer provenance and controls skew but adds durable intent, version routing, storage, source-cut reconciliation, on-read merge and stronger failure/refusal policies. A queue delivery retry must use a stable post ID; an old indexing worker cannot replace v2 with v1; a retried client query retains first-ingress deadline.
+Design A can fit a uniformly small-follower, public, bounded-staleness product *after* correcting unsafe contracts. As proposed, it does not satisfy this strict export or private visibility requirement. B improves answer provenance and controls skew but adds version routing, generation metadata, source-cut reconciliation, on-read merge and stronger failure/refusal policies. A queue delivery retry must use a stable post ID; an old indexing worker cannot replace v2 with v1; a retried client query retains first-ingress deadline.
 
 ## Revocation confirmation is not merely cache expiry
 
